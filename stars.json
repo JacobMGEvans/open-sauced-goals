@@ -1,21 +1,21 @@
 [
   {
     "full_name": "aidenybai/tla-ts",
-    "stargazers_count": 288,
-    "open_issues_count": 135,
+    "stargazers_count": 293,
+    "open_issues_count": 137,
     "forks_count": 14
   },
   {
     "full_name": "ArtificialAnalysis/Stirrup",
-    "stargazers_count": 733,
-    "open_issues_count": 30,
-    "forks_count": 79
+    "stargazers_count": 737,
+    "open_issues_count": 32,
+    "forks_count": 80
   },
   {
     "full_name": "permissionlesstech/bitchat",
-    "stargazers_count": 37201,
-    "open_issues_count": 184,
-    "forks_count": 5894
+    "stargazers_count": 37218,
+    "open_issues_count": 173,
+    "forks_count": 5901
   },
   {
     "full_name": "aidenybai/bippy",
@@ -25,27 +25,27 @@
   },
   {
     "full_name": "openai/codex",
-    "stargazers_count": 136294,
-    "open_issues_count": 28487,
-    "forks_count": 21626
+    "stargazers_count": 136629,
+    "open_issues_count": 28779,
+    "forks_count": 21656
   },
   {
     "full_name": "alchemy-run/alchemy-async",
-    "stargazers_count": 2212,
+    "stargazers_count": 2213,
     "open_issues_count": 121,
     "forks_count": 138
   },
   {
     "full_name": "aidenybai/react-scan",
-    "stargazers_count": 21882,
+    "stargazers_count": 21880,
     "open_issues_count": 77,
     "forks_count": 394
   },
   {
     "full_name": "mastra-ai/mastra",
-    "stargazers_count": 29781,
-    "open_issues_count": 920,
-    "forks_count": 3131
+    "stargazers_count": 29854,
+    "open_issues_count": 909,
+    "forks_count": 3147
   },
   {
     "full_name": "JacobMGEvans/dig-everything",
@@ -55,7 +55,7 @@
   },
   {
     "full_name": "cloudflare/partykit",
-    "stargazers_count": 1318,
+    "stargazers_count": 1320,
     "open_issues_count": 64,
     "forks_count": 88
   },
@@ -67,9 +67,9 @@
   },
   {
     "full_name": "GoogleChromeLabs/squoosh",
-    "stargazers_count": 26222,
-    "open_issues_count": 261,
-    "forks_count": 2219
+    "stargazers_count": 26231,
+    "open_issues_count": 262,
+    "forks_count": 2223
   },
   {
     "full_name": "JacobMGEvans/stripe-with-webhooks-and-metadata",
@@ -115,8 +115,8 @@
   },
   {
     "full_name": "actions/toolkit",
-    "stargazers_count": 5919,
-    "open_issues_count": 624,
+    "stargazers_count": 5921,
+    "open_issues_count": 627,
     "forks_count": 1847
   },
   {
@@ -127,7 +127,7 @@
   },
   {
     "full_name": "pingdotgg/uploadthing",
-    "stargazers_count": 5386,
+    "stargazers_count": 5387,
     "open_issues_count": 51,
     "forks_count": 453
   },
@@ -139,13 +139,13 @@
   },
   {
     "full_name": "vercel/next.js",
-    "stargazers_count": 143627,
-    "open_issues_count": 4108,
-    "forks_count": 32718
+    "stargazers_count": 143749,
+    "open_issues_count": 4149,
+    "forks_count": 32694
   },
   {
     "full_name": "t3-oss/t3-env",
-    "stargazers_count": 4029,
+    "stargazers_count": 4028,
     "open_issues_count": 39,
     "forks_count": 132
   },
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "drizzle-team/drizzle-orm",
-    "stargazers_count": 36373,
-    "open_issues_count": 2082,
-    "forks_count": 1797
+    "stargazers_count": 36410,
+    "open_issues_count": 2087,
+    "forks_count": 1800
   },
   {
     "full_name": "aidenwallis/kysely-d1",
