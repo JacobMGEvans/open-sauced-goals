@@ -1,33 +1,33 @@
 [
   {
     "full_name": "aidenybai/tla-ts",
-    "stargazers_count": 337,
-    "open_issues_count": 43,
+    "stargazers_count": 341,
+    "open_issues_count": 69,
     "forks_count": 15
   },
   {
     "full_name": "ArtificialAnalysis/Stirrup",
-    "stargazers_count": 753,
-    "open_issues_count": 37,
-    "forks_count": 82
+    "stargazers_count": 756,
+    "open_issues_count": 39,
+    "forks_count": 83
   },
   {
     "full_name": "permissionlesstech/bitchat",
-    "stargazers_count": 37321,
-    "open_issues_count": 158,
-    "forks_count": 5910
+    "stargazers_count": 37354,
+    "open_issues_count": 324,
+    "forks_count": 5914
   },
   {
     "full_name": "aidenybai/bippy",
-    "stargazers_count": 1438,
-    "open_issues_count": 38,
+    "stargazers_count": 1439,
+    "open_issues_count": 39,
     "forks_count": 40
   },
   {
     "full_name": "openai/codex",
-    "stargazers_count": 137961,
-    "open_issues_count": 30345,
-    "forks_count": 21842
+    "stargazers_count": 138652,
+    "open_issues_count": 31051,
+    "forks_count": 21949
   },
   {
     "full_name": "alchemy-run/alchemy-async",
@@ -37,15 +37,15 @@
   },
   {
     "full_name": "aidenybai/react-scan",
-    "stargazers_count": 21876,
-    "open_issues_count": 76,
-    "forks_count": 392
+    "stargazers_count": 21879,
+    "open_issues_count": 77,
+    "forks_count": 393
   },
   {
     "full_name": "mastra-ai/mastra",
-    "stargazers_count": 30147,
-    "open_issues_count": 838,
-    "forks_count": 3208
+    "stargazers_count": 30207,
+    "open_issues_count": 935,
+    "forks_count": 3214
   },
   {
     "full_name": "JacobMGEvans/dig-everything",
@@ -56,8 +56,8 @@
   {
     "full_name": "cloudflare/partykit",
     "stargazers_count": 1332,
-    "open_issues_count": 65,
-    "forks_count": 89
+    "open_issues_count": 66,
+    "forks_count": 90
   },
   {
     "full_name": "mswjs/source",
@@ -67,7 +67,7 @@
   },
   {
     "full_name": "GoogleChromeLabs/squoosh",
-    "stargazers_count": 26290,
+    "stargazers_count": 26301,
     "open_issues_count": 264,
     "forks_count": 2229
   },
@@ -91,7 +91,7 @@
   },
   {
     "full_name": "itsMapleLeaf/reacord",
-    "stargazers_count": 783,
+    "stargazers_count": 782,
     "open_issues_count": 7,
     "forks_count": 13
   },
@@ -115,8 +115,8 @@
   },
   {
     "full_name": "actions/toolkit",
-    "stargazers_count": 5922,
-    "open_issues_count": 639,
+    "stargazers_count": 5927,
+    "open_issues_count": 634,
     "forks_count": 1855
   },
   {
@@ -127,9 +127,9 @@
   },
   {
     "full_name": "pingdotgg/uploadthing",
-    "stargazers_count": 5393,
-    "open_issues_count": 52,
-    "forks_count": 452
+    "stargazers_count": 5392,
+    "open_issues_count": 51,
+    "forks_count": 451
   },
   {
     "full_name": "pingdotgg/zact",
@@ -139,13 +139,13 @@
   },
   {
     "full_name": "vercel/next.js",
-    "stargazers_count": 144068,
-    "open_issues_count": 4221,
-    "forks_count": 32700
+    "stargazers_count": 144033,
+    "open_issues_count": 4236,
+    "forks_count": 32538
   },
   {
     "full_name": "t3-oss/t3-env",
-    "stargazers_count": 4028,
+    "stargazers_count": 4027,
     "open_issues_count": 40,
     "forks_count": 133
   },
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "drizzle-team/drizzle-orm",
-    "stargazers_count": 36663,
-    "open_issues_count": 2096,
-    "forks_count": 1839
+    "stargazers_count": 36544,
+    "open_issues_count": 2097,
+    "forks_count": 1844
   },
   {
     "full_name": "aidenwallis/kysely-d1",
